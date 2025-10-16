@@ -1,0 +1,5 @@
+ignore:
+  software_supply_chain:
+    AGPL-3.0-or-later:
+      /requirements.txt:
+        reason: "RISK_ACCEPTED"
